@@ -44,7 +44,7 @@ Notice that a Vault or Percona server is never found with another Vault or Perco
 
 # Main Documentation
 
-Clone the repository from [here](https://lab.jmaconsulting.biz/jma/civipress/civipress/-/tree/main)
+Clone the repository from [here](https://github.com/JMAConsulting/CiviPress)
 <br></br>
 
 ## <u>1. Vault Servers</u>
