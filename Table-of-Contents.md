@@ -1,4 +1,3 @@
-# Table of Contents
 ## Complete Steps For Manual Aegir + CiviPress Backend
 [VPS](https://lab.jmaconsulting.biz/jma/civipress/civipress/-/wikis/101_VPS-Setup)
 
