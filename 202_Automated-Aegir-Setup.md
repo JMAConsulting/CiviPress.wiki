@@ -28,7 +28,7 @@ The following values will be used for the examples:
 
 # Main Documentation
 
-Clone the repository from [here](https://lab.jmaconsulting.biz/jma/civipress/civipress/-/tree/main)
+Clone the repository from [here](https://github.com/JMAConsulting/CiviPress)
 <br></br>
 
 ## <u>1. Add Aegir, ProxySQL, and Orchestrator Users in Primary Percona</u>
