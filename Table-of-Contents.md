@@ -1,5 +1,5 @@
 ## Complete Steps For Manual Aegir + CiviPress Backend
-[VPS](https://lab.jmaconsulting.biz/jma/civipress/civipress/-/wikis/101_VPS-Setup)
+[VPS](https://github.com/JMAConsulting/CiviPress/wiki/VPS-Setup)
 
 [HashiCorp Vault High Availability Cluster](https://lab.jmaconsulting.biz/jma/civipress/civipress/-/wikis/102_Vault-Server-Setup)
 
