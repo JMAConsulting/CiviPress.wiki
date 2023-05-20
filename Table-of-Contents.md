@@ -1,5 +1,5 @@
 # Complete Steps For Manual Aegir + CiviPress Backend
-[HashiCorp Vault High Availability Cluster](https://lab.jmaconsulting.biz/jma/civipress/civipress/-/wikis/102_Vault-Server-Setup)
+[HashiCorp Vault High Availability Cluster](https://github.com/JMAConsulting/CiviPress/wiki/Vault-Server-Setup)
 
 [Percona Primary-Secondary Replication and TDE](https://lab.jmaconsulting.biz/jma/civipress/civipress/-/wikis/103_Percona-Server-Setup)
 
