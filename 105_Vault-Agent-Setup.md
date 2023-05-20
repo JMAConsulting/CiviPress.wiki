@@ -91,7 +91,7 @@ $ sudo nano /var/lib/vault_agent/vault-agent-config.hcl
 <br></br>
 *Identity: vault-agent-config.hcl*
 
-```json
+```
 pid_file = "./pidfile"
 
 vault {
