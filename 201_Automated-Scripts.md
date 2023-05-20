@@ -312,7 +312,7 @@ $ ansible-playbook -l d4.jmaconsulting.biz ./start_replication.yml -i production
 
 Follow the steps in the link below to setup a front-end aegir instance. Proceed to steps 6b and onwards for a regular WordPress + CiviCRM instance connected to the CiviPress infrastructure. For JMA, we likely will never use steps 6b and onwards.
 
-[Aegir Front End](https://lab.jmaconsulting.biz/jma/civipress/civipress/-/wikis/201_Aegir_Setup_Automated)
+[Aegir Front End](https://github.com/JMAConsulting/CiviPress/wiki/202_Automated-Aegir-Setup)
 
 
 <br></br>
